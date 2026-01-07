@@ -1,0 +1,13 @@
+```gitignore
+# Cache Python (fichiers compilés .pyc)
+__pycache__/
+*.pyc
+
+# Environnements virtuels (si vous en utilisez)
+venv/
+env/
+.env
+
+# Dossiers systèmes
+.DS_Store
+Thumbs.db
